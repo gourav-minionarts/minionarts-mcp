@@ -1,0 +1,10 @@
+{
+  "name": "minionarts-mcp",
+  "version": "1.0.0",
+  "description": "Connect AI assistants to MinionArts for cinematic image and video production, structured creative projects and visual storytelling.",
+  "mcpServers": {
+    "minionarts": {
+      "httpUrl": "https://api.minionarts.com/mcp"
+    }
+  }
+}

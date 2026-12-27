@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "minionarts": {
+      "url": "https://api.minionarts.com/mcp"
+    }
+  }
+}

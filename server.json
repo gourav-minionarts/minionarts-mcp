@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.minionarts/mcp",
+  "title": "MinionArts MCP",
+  "description": "Plan storyboards, manage creative projects, and run image and video workflows in MinionArts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.minionarts.com/mcp",
+  "remotes": [{ "type": "streamable-http", "url": "https://api.minionarts.com/mcp" }]
+}

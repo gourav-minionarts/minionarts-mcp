@@ -1,0 +1,11 @@
+{
+  "name": "minionarts-mcp",
+  "version": "1.0.0",
+  "description": "Connect AI assistants to MinionArts for cinematic image and video production, structured creative projects and visual storytelling.",
+  "author": { "name": "MinionArts", "email": "hello@minionarts.com" },
+  "homepage": "https://www.minionarts.com/mcp",
+  "repository": "https://github.com/gourav-minionarts/minionarts-mcp",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": ["mcp", "video", "image", "storyboard", "filmmaking"]
+}
