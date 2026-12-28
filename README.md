@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.minionarts.com/mcp"><img src="assets/logo.png" alt="MinionArts" width="320"></a>
+  <a href="https://www.minionarts.com/mcp?utm_source=github&amp;utm_medium=mcp_directory&amp;utm_campaign=minionarts_mcp"><img src="assets/logo.png" alt="MinionArts" width="320"></a>
 </p>
 
 # MinionArts MCP
@@ -55,7 +55,7 @@ Then run `/mcp auth minionarts` and sign in.
 
 ### Other apps
 
-Add a remote MCP server using the address above and choose Streamable HTTP. The app must support OAuth sign-in. See the [setup guide](https://www.minionarts.com/mcp).
+Add a remote MCP server using the address above and choose Streamable HTTP. The app must support OAuth sign-in. See the [setup guide](https://www.minionarts.com/mcp?utm_source=github&utm_medium=mcp_directory&utm_campaign=minionarts_mcp).
 
 ## Try it
 
@@ -83,8 +83,8 @@ These files are a snapshot from 27 December 2026. The live server is always the 
 
 ## Help and policies
 
-- [Documentation](https://www.minionarts.com/docs/agents-and-integrations/mcp-and-plugin)
-- [Pricing](https://www.minionarts.com/pricing)
+- [Documentation](https://www.minionarts.com/docs/agents-and-integrations/mcp-and-plugin?utm_source=github&utm_medium=mcp_directory&utm_campaign=minionarts_mcp)
+- [Pricing](https://www.minionarts.com/pricing?utm_source=github&utm_medium=mcp_directory&utm_campaign=minionarts_mcp)
 - [Privacy policy](https://www.minionarts.com/privacy-policy)
 - [Terms of service](https://www.minionarts.com/terms-of-service)
 - Support: [hello@minionarts.com](mailto:hello@minionarts.com)
